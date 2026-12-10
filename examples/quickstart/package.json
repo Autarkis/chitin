@@ -10,7 +10,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4179 --strictPort",
     "test": "playwright test",
-    "benchmark:samples": "playwright test tests/sample-quality.benchmark.spec.ts --project=chromium --reporter=line"
+    "benchmark:samples": "playwright test tests/sample-quality.benchmark.spec.ts --project=chrome --reporter=line"
   },
   "dependencies": {
     "@autarkis/chitin-wasm": "file:../../integrations/chitin-wasm",
