@@ -138,7 +138,7 @@ test.describe("sample collider quality acceptance", () => {
   for (const scenario of scenarios) {
     test(`${scenario.name} records deterministic artifact-fit metrics`, async ({ page }, testInfo) => {
       test.skip(
-        testInfo.project.name !== "chromium",
+        testInfo.project.name !== "chrome",
         "Pinned Chromium is the benchmark runtime; functional behavior remains cross-browser tested.",
       );
       const acceptance = config.samples[scenario.name];
